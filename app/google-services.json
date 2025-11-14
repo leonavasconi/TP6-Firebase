@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "309262046173",
+    "project_id": "tovommobile",
+    "storage_bucket": "tovommobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309262046173:android:ae205ec02b55a337095c34",
+        "android_client_info": {
+          "package_name": "com.tovom.appfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDz-_lLnK9eqZVbaTZMRZ5cYaFMsJMBIo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
